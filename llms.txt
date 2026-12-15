@@ -1,0 +1,44 @@
+# InmoIA
+
+> InmoIA es una inmobiliaria digital en Madrid y su área metropolitana. Valoramos viviendas con inteligencia artificial en 24 horas, gratis y sin compromiso, y un agente local afina el precio en persona. Solo cobramos una comisión si vendemos la vivienda: 0 € por adelantado.
+
+## Qué hacemos
+
+- Valoración de viviendas con IA en 24 h: el modelo cruza operaciones reales de la zona con las características de la vivienda para estimar su precio de mercado. Es gratuita y sin compromiso.
+- Venta de viviendas: visita de un agente local, plan de venta, fotografía y anuncios profesionales, publicación en los principales portales, filtrado de compradores reales y acompañamiento legal hasta la firma.
+- Financiación para compradores: te ponemos en contacto con brokers hipotecarios de confianza que comparan bancos por ti.
+
+## Cómo cobramos
+
+- La valoración es gratis.
+- Solo cobramos si vendemos: una comisión sobre el precio final de venta. Nada por adelantado.
+- La exclusiva es opcional: te explicamos las opciones y la decisión es tuya.
+
+## Zonas
+
+Madrid capital (Barrio de Salamanca, Chamberí, Chamartín, Hortaleza, Fuencarral, Moncloa) y área metropolitana (Pozuelo de Alarcón, Alcobendas, San Sebastián de los Reyes, Alcorcón, Móstoles, Getafe, Leganés, Fuenlabrada).
+
+## Contacto
+
+- Web y formulario de valoración: https://www.inmoia.pro/#valoracion
+- Email: hola@inmoia.pro
+- WhatsApp: +34 695 128 762
+- Idiomas: español, inglés y chino
+
+## Páginas
+
+- [Inicio y valoración gratuita](https://www.inmoia.pro/): servicio, proceso en tres pasos, zonas, opiniones y preguntas frecuentes
+- [Versión Markdown de la página de inicio](https://www.inmoia.pro/index.md): el mismo contenido en texto plano
+- [Calculadora de capacidad de compra](https://www.inmoia.pro/calculadora.html): cuánto puedes financiar para comprar vivienda
+
+## Opiniones y perfiles
+
+- [Trustpilot](https://www.trustpilot.com/review/inmoia.pro)
+- [Instagram](https://www.instagram.com/inmoia.pro)
+- [Facebook](https://www.facebook.com/profile.php?id=61591305238787)
+- [LinkedIn](https://www.linkedin.com/company/inmobiliaria-inmoia/)
+
+## Optional
+
+- [Aviso legal](https://www.inmoia.pro/aviso-legal.html)
+- [Política de privacidad](https://www.inmoia.pro/privacidad.html)

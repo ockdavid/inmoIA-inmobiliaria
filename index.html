@@ -14,7 +14,9 @@
   <meta property="og:locale" content="es_ES" />
   <meta property="og:locale:alternate" content="en_US" />
   <meta property="og:locale:alternate" content="zh_CN" />
-  <meta property="og:image" content="assets/img/hero-interior.webp" />
+  <meta property="og:url" content="https://www.inmoia.pro/" />
+  <meta property="og:site_name" content="InmoIA" />
+  <meta property="og:image" content="https://www.inmoia.pro/assets/img/hero-interior.webp" />
 
   <link rel="icon" type="image/svg+xml" href="assets/logos/inmoia-icon.svg?v=2" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -24,17 +26,91 @@
   <link rel="preload" as="image" href="assets/img/hero-interior.webp?v=2" fetchpriority="high" />
   <link rel="stylesheet" href="styles.css?v=20260814" />
 
+  <!-- Versiones para agentes de IA: llms.txt (resumen) e index.md (esta página en Markdown) -->
+  <link rel="alternate" type="text/markdown" href="https://www.inmoia.pro/index.md" />
+  <link rel="describedby" type="text/plain" href="https://www.inmoia.pro/llms.txt" />
+  <link rel="sitemap" type="application/xml" href="https://www.inmoia.pro/sitemap.xml" />
+
+  <!-- Datos estructurados. Si cambias textos de la web (zonas, FAQ...), actualízalos aquí también. -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "RealEstateAgent",
-    "name": "InmoIA",
-    "description": "Inmobiliaria digital en Madrid y su área metropolitana. Valoración de viviendas con inteligencia artificial en 24 horas.",
-    "areaServed": ["Barrio de Salamanca, Madrid", "Chamberí, Madrid", "Chamartín, Madrid", "Hortaleza, Madrid", "Fuencarral, Madrid", "Moncloa, Madrid", "Pozuelo de Alarcón", "La Moraleja", "Alcobendas", "San Sebastián de los Reyes"],
-    "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "addressRegion": "Madrid", "addressCountry": "ES" },
-    "url": "https://www.inmoia.pro/",
-    "priceRange": "Comisión solo al vender",
-    "knowsLanguage": ["es", "en", "zh"]
+    "@graph": [
+      {
+        "@type": "RealEstateAgent",
+        "@id": "https://www.inmoia.pro/#negocio",
+        "name": "InmoIA",
+        "description": "Inmobiliaria digital en Madrid y su área metropolitana. Valoración de viviendas con inteligencia artificial en 24 horas, gratis y sin compromiso. Solo cobramos comisión si vendemos.",
+        "url": "https://www.inmoia.pro/",
+        "logo": "https://www.inmoia.pro/assets/logos/inmoia-logo-casita-dark.svg",
+        "image": "https://www.inmoia.pro/assets/img/hero-interior.webp",
+        "email": "hola@inmoia.pro",
+        "telephone": "+34 695 128 762",
+        "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "addressRegion": "Comunidad de Madrid", "addressCountry": "ES" },
+        "areaServed": [
+          { "@type": "City", "name": "Madrid" },
+          { "@type": "Place", "name": "Barrio de Salamanca, Madrid" },
+          { "@type": "Place", "name": "Chamberí, Madrid" },
+          { "@type": "Place", "name": "Chamartín, Madrid" },
+          { "@type": "Place", "name": "Hortaleza, Madrid" },
+          { "@type": "Place", "name": "Fuencarral, Madrid" },
+          { "@type": "Place", "name": "Moncloa, Madrid" },
+          { "@type": "City", "name": "Pozuelo de Alarcón" },
+          { "@type": "City", "name": "Alcobendas" },
+          { "@type": "City", "name": "San Sebastián de los Reyes" },
+          { "@type": "City", "name": "Alcorcón" },
+          { "@type": "City", "name": "Móstoles" },
+          { "@type": "City", "name": "Getafe" },
+          { "@type": "City", "name": "Leganés" },
+          { "@type": "City", "name": "Fuenlabrada" }
+        ],
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer service",
+          "email": "hola@inmoia.pro",
+          "telephone": "+34 695 128 762",
+          "availableLanguage": ["es", "en", "zh"]
+        },
+        "sameAs": [
+          "https://www.instagram.com/inmoia.pro",
+          "https://www.facebook.com/profile.php?id=61591305238787",
+          "https://www.linkedin.com/company/inmobiliaria-inmoia/",
+          "https://www.trustpilot.com/review/inmoia.pro"
+        ],
+        "priceRange": "Valoración gratis · comisión solo al vender",
+        "knowsLanguage": ["es", "en", "zh"],
+        "makesOffer": { "@id": "https://www.inmoia.pro/#valoracion-ia" }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.inmoia.pro/#web",
+        "url": "https://www.inmoia.pro/",
+        "name": "InmoIA",
+        "inLanguage": "es-ES",
+        "publisher": { "@id": "https://www.inmoia.pro/#negocio" }
+      },
+      {
+        "@type": "Offer",
+        "@id": "https://www.inmoia.pro/#valoracion-ia",
+        "name": "Valoración de vivienda con IA en 24 h",
+        "description": "Estimación del precio de mercado de tu vivienda con inteligencia artificial en 24 horas, ajustada después por un agente local. Gratuita y sin compromiso.",
+        "price": "0",
+        "priceCurrency": "EUR",
+        "url": "https://www.inmoia.pro/#valoracion",
+        "seller": { "@id": "https://www.inmoia.pro/#negocio" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.inmoia.pro/#faq",
+        "mainEntity": [
+          { "@type": "Question", "name": "¿Cuánto cuesta la valoración?", "acceptedAnswer": { "@type": "Answer", "text": "Nada. Es totalmente gratuita y sin ningún compromiso. Te damos una primera estimación con IA en 24 h y, si quieres, la afinamos con una visita." } },
+          { "@type": "Question", "name": "¿Cuándo y cuánto cobráis?", "acceptedAnswer": { "@type": "Answer", "text": "Solo cobramos si vendemos tu vivienda: una comisión sobre el precio final de venta. Cero euros por adelantado y cero riesgo para ti." } },
+          { "@type": "Question", "name": "¿Qué es exactamente la «valoración con IA»?", "acceptedAnswer": { "@type": "Answer", "text": "Un modelo que analiza operaciones reales y las características de tu vivienda para estimar su precio de mercado. Después, un agente local lo ajusta en persona." } },
+          { "@type": "Question", "name": "¿En qué zonas trabajáis?", "acceptedAnswer": { "@type": "Answer", "text": "En Madrid y su área metropolitana: Salamanca, Chamberí, Chamartín, Alcorcón, Móstoles, Getafe y alrededores. Si tu vivienda está cerca, escríbenos igualmente." } },
+          { "@type": "Question", "name": "¿Tengo que firmar exclusiva?", "acceptedAnswer": { "@type": "Answer", "text": "Te explicamos todas las opciones. La exclusiva nos permite invertir más en vender tu casa (fotos, campaña, portales), pero la decisión siempre es tuya." } }
+        ]
+      }
+    ]
   }
   </script>
 </head>

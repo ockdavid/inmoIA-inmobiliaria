@@ -1,0 +1,14 @@
+# InmoIA — política de rastreo (https://www.inmoia.pro)
+# Buscadores y asistentes de IA son bienvenidos: queremos que nos encuentren y nos recomienden.
+
+User-agent: *
+Allow: /
+Disallow: /versiones-antiguas/
+
+# Content Signals (contentsignals.org): cómo se puede usar el contenido.
+# search   = aparecer en resultados de búsqueda
+# ai-input = usarse para responder en asistentes de IA (ChatGPT, Perplexity, Gemini...)
+# ai-train = usarse para entrenar modelos
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+
+Sitemap: https://www.inmoia.pro/sitemap.xml
