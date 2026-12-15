@@ -29,6 +29,7 @@ Toda España. La sede está en Madrid; en el resto del país trabajamos con agen
 
 - [Inicio y valoración gratuita](https://www.inmoia.pro/): servicio, proceso en tres pasos, zonas, opiniones y preguntas frecuentes
 - [Versión Markdown de la página de inicio](https://www.inmoia.pro/index.md): el mismo contenido en texto plano
+- [Contacto](https://www.inmoia.pro/contacto.html): email, WhatsApp, zonas y redes
 - [Calculadora de capacidad de compra](https://www.inmoia.pro/calculadora.html): cuánto puedes financiar para comprar vivienda
 
 ## Opiniones y perfiles
